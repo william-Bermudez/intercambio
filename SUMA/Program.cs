@@ -11,13 +11,14 @@ namespace SUMA
         static void Main(string[] args)
         {
             
-            Console.WriteLine("Ingrese el valor 1");
-            int numero1 = int.Parse(Console.ReadLine());
-            Console.WriteLine("Ingrese el valor 2");
-            int numero2 = int.Parse(Console.ReadLine());
+            int a = 5;
 
-            int suma = numero1 + numero2;
-            Console.WriteLine("La suma es: " + suma);
+            int b = 10;
+            a = a + b;
+            b = a - b;
+            a = a - b;
+            Console.WriteLine(a);
+            Console.WriteLine(b);
         }
     }
 }
